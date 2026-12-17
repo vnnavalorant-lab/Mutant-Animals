@@ -13,10 +13,10 @@ public class ClientSetup {
     @SubscribeEvent
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerEntityRenderer(ModEntities.BIRD_2027.get(),
-                context -> new GlbMobRenderer<>(context, "bird2027", 0.5F, 1.2F, 0.0F));
+                context -> new GlbMobRenderer<>(context, "bird2027", 1.0F, 2.5F, 0.0F));
         event.registerEntityRenderer(ModEntities.SEAL_2029.get(),
-                context -> new GlbMobRenderer<>(context, "seal2029", 0.7F, 1.6F, 0.0F));
+                context -> new GlbMobRenderer<>(context, "seal2029", 1.5F, 4.15F, 0.0F));
         event.registerEntityRenderer(ModEntities.LION_2029.get(),
-                context -> new GlbMobRenderer<>(context, "lion2029", 0.65F, 1.5F, -0.09F));
+                context -> new GlbMobRenderer<>(context, "lion2029", 1.3F, 3.4F, -0.09F));
     }
 }

@@ -16,19 +16,19 @@ public class ModEntities {
 
     public static final RegistryObject<EntityType<Bird2027Entity>> BIRD_2027 = ENTITIES.register("bird2027",
             () -> EntityType.Builder.of(Bird2027Entity::new, MobCategory.MONSTER)
-                    .sized(0.8F, 1.2F)
+                    .sized(1.5F, 2.5F)
                     .clientTrackingRange(8)
                     .build("bird2027"));
 
     public static final RegistryObject<EntityType<Seal2029Entity>> SEAL_2029 = ENTITIES.register("seal2029",
             () -> EntityType.Builder.of(Seal2029Entity::new, MobCategory.MONSTER)
-                    .sized(1.0F, 0.95F)
+                    .sized(2.5F, 2.5F)
                     .clientTrackingRange(8)
                     .build("seal2029"));
 
     public static final RegistryObject<EntityType<Lion2029Entity>> LION_2029 = ENTITIES.register("lion2029",
             () -> EntityType.Builder.of(Lion2029Entity::new, MobCategory.MONSTER)
-                    .sized(0.9F, 1.1F)
+                    .sized(2.0F, 2.5F)
                     .clientTrackingRange(8)
                     .build("lion2029"));
 }

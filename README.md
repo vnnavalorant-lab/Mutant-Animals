@@ -33,7 +33,7 @@ No computador:
 - Drop: 0-2 couros
 
 ## Ajustes rápidos
-- Tamanho visual: escala de cada modelo em `ClientSetup` (bird 1.2, seal 1.6, lion 1.5)
+- Tamanho visual: escala de cada modelo em `ClientSetup` (bird 2.5, seal 4.15, lion 3.4 — todos com ~2,5 blocos de altura)
 - Tamanho da hitbox: `.sized(...)` em `ModEntities`
 - Vida/velocidade/dano: `Bird2027Entity.createAttributes()`
 - Velocidade do ciclo de caminhada: fator `1.4F` em `GlbMobRenderer`
